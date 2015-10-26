@@ -20,7 +20,11 @@ http://learnxinyminutes.com/docs/julia/
 * 서브 타입 만들기 (subtyping operator 를 사용한다)
 
 > 타입 정의 밖에서 추가적인 생성자를 만들 수 있는데, outer constructor 라고 한다.
+> 타입과 동일한 이름을 사용하며, 생성자를 디폴트로 사용할 값을 전달하여 호출한다.
 
-* outer constructor 형태로 추가 생성자 만들기
+* outer constructor 만들기
 
-* 
+> inner constructor 를 정의하면, 디폴트 생성자를 사용할 수 없으며, 값을 제약할 때 사용할 수 있다.
+> outer constructor 를 더 선호한다.
+
+* inner constructor 만들기
